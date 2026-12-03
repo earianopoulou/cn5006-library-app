@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    background: #f7f3ea;
+    color: #233b30;
+    font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.site-header,
+main {
+    width: min(1120px, 92%);
+    margin-inline: auto;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-block: 1.25rem;
+}
+
+.site-header a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-header a:hover {
+    text-decoration: underline;
+}
+
+.site-name {
+    font: bold 1.4rem Georgia, serif;
+}
+
+.library-hero {
+    padding: clamp(2rem, 8vw, 6rem) clamp(1.25rem, 6vw, 4rem);
+    border-radius: 1rem;
+    background-image:
+        linear-gradient(90deg, rgba(247, 243, 234, 0.97) 0%,
+            rgba(247, 243, 234, 0.85) 55%, rgba(247, 243, 234, 0.42) 100%),
+        url("pictures/library-main.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 29rem;
+}
+
+.hero-content h1 {
+    margin: 0;
+    font: bold clamp(2.2rem, 5.5vw, 4.5rem)/1.08 Georgia, serif;
+}
+
+.register-button {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.7rem 1.25rem;
+    border-radius: 0.4rem;
+    background: #233b30;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-button:hover {
+    background: #365646;
+}
+
+@media (max-width: 720px) {
+    .library-hero {
+        background-image:
+            linear-gradient(rgba(247, 243, 234, 0.80), rgba(247, 243, 234, 0.87)),
+            url("pictures/library-main.jpg");
+    }
+}
+
+.location-section {
+    margin: 2rem 0 3rem;
+}
+
+.location-section h2 {
+    margin: 0;
+    font: bold 2rem Georgia, serif;
+}
+
+.location-section p {
+    margin: 0.4rem 0 1rem;
+}
+
+#library-map {
+    height: clamp(260px, 40vw, 380px);
+    border-radius: 1rem;
+    overflow: hidden;
+}

@@ -1,0 +1,126 @@
+.auth-page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1.5rem;
+    display: grid;
+    place-items: center;
+    background-color: #f7f3ea;
+    background-image:
+        linear-gradient(rgba(247, 243, 234, 0.72), rgba(247, 243, 234, 0.88)),
+        url("pictures/reading-room.jpg");
+    background-position: center;
+    background-size: cover;
+    color: #233b30;
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.auth-card {
+    box-sizing: border-box;
+    width: min(100%, 29rem);
+    padding: clamp(1.25rem, 5vw, 2.5rem);
+    border: 1px solid #d6cec0;
+    border-radius: 1rem;
+    background: #fffcf6;
+    box-shadow: 0 14px 40px rgba(35, 59, 48, 0.12);
+}
+
+.auth-card a {
+    color: #365646;
+}
+
+.auth-card h1 {
+    margin: 0.75rem 0 1.5rem;
+    font: bold clamp(2rem, 6vw, 2.75rem)/1.1 Georgia, serif;
+}
+
+.auth-card label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+.auth-card input,
+.auth-card select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #9aab9e;
+    border-radius: 0.4rem;
+    background: white;
+    color: inherit;
+    font: inherit;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+    outline: 2px solid #365646;
+    outline-offset: 2px;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 0.75rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background: #233b30;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-card button:hover {
+    background: #365646;
+}
+
+.auth-card [role="status"] {
+    padding: 0.75rem;
+    border-radius: 0.4rem;
+    background: #e8eee6;
+}
+
+
+.account-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.account-actions form {
+    margin: 0;
+}
+
+.account-actions .logout-button {
+    width: auto;
+    padding: 0.45rem 0.85rem;
+    border: 1px solid #9aab9e;
+    background: transparent;
+    color: #233b30;
+    font-size: 0.9rem;
+}
+
+.account-actions .logout-button:hover {
+    background: #e8eee6;
+}
+
+
+.account-menu {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 1.25rem;
+}
+
+.account-menu a {
+    padding: 0.65rem 0.85rem;
+    border-radius: 0.4rem;
+    background: #e8eee6;
+    text-decoration: none;
+}
+
+.account-menu a:hover {
+    background: #dbe6dd;
+}
